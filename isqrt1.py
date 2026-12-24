@@ -1,0 +1,1 @@
+print(isqrt(80))  # 8
