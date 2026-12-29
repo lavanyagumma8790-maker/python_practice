@@ -1,0 +1,5 @@
+1. Create an empty list and add 5 different type of elements like int ,float etc. and print each element like by line using for loop (for-in) and also print side by side using for loop(for-range).
+2. Initialize 10 int list elements and print the elements which are in between 20 and 50.
+3. Initialize 10 complex list elements and print real part and imag part of each element 
+4. Initialize 5 dictionary elements related to employee details like name, salary, exp etc. and print both key and value.
+5. Create an empty list variable and add 10 elements into it at a time and print the first half and then second half separately
